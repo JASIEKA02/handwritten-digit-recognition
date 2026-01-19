@@ -57,3 +57,8 @@ Here are three standard approaches to solving this problem:
 
 **Challenges:**
 * Misclassifications occurred mostly between digits that look similar (e.g., distinguishing a messy "4" from a "9").
+
+## Credits
+* **Jan Jakubowski** - Creator
+* **Mateusz Grygiel** - Creator
+* **Miss Joanna Piaske** - Project Supervisor / Special Thanks
